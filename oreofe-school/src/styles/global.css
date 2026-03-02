@@ -1,0 +1,349 @@
+:root {
+  --primary: #0c3c78; /* Dark blue */
+  --accent: #0095FF; /* CTA buttons */
+  --bg: #ffffff;
+  --text: #000000;
+  --subtext: #555555;
+}
+
+/*homepage*/
+body {
+  margin: 0;
+  font-family: 'Comfortaa', sans-serif;
+  background: var(--bg);
+  color: var(--text);
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+/* Hero */
+.hero {
+  height: 90vh;
+  background: url('/images/school-hero.jpg') center/cover no-repeat;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  text-align: center;
+}
+
+.hero-content h1 {
+  font-size: 3rem;
+  margin-bottom: 20px;
+}
+
+.hero-content p {
+  font-size: 1.2rem;
+  margin-bottom: 30px;
+}
+
+.cta-btn {
+  background: var(--accent);
+  color: white;
+  padding: 12px 25px;
+  border-radius: 6px;
+  font-weight: bold;
+}
+
+/* Our Schools */
+.our-schools {
+  padding: 60px 20px;
+  text-align: center;
+}
+
+.schools-grid {
+  display: flex;
+  justify-content: center;
+  gap: 40px;
+  margin-top: 30px;
+  flex-wrap: wrap;
+}
+
+.school-card img {
+  width: 300px;
+  height: 200px;
+  object-fit: cover;
+  border-radius: 8px;
+}
+
+.school-card h3 {
+  margin-top: 15px;
+}
+
+.school-card p {
+  color: var(--subtext);
+}
+
+/* Facilities */
+.facilities {
+  padding: 60px 20px;
+  background: #f5f5f5;
+  text-align: center;
+}
+
+.facilities-grid {
+  display: flex;
+  justify-content: center;
+  gap: 40px;
+  margin-top: 30px;
+  flex-wrap: wrap;
+}
+
+.facility-card {
+  width: 220px;
+  height: 150px;
+  background: white;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 8px;
+  font-weight: bold;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+/* Activities */
+.activities {
+  padding: 60px 20px;
+  text-align: center;
+}
+
+.activities-grid {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  margin-top: 30px;
+  flex-wrap: wrap;
+}
+
+.activity-card {
+  width: 200px;
+  height: 120px;
+  background: #e0e0e0;
+  border-radius: 8px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: bold;
+}
+
+/* About Page */
+.about-page {
+  padding: 60px 20px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+/* Mission & Vision */
+.mission-vision {
+  text-align: center;
+  margin-bottom: 60px;
+}
+
+.mission-vision h2 {
+  margin-bottom: 20px;
+}
+
+/* Values */
+.values {
+  text-align: center;
+  margin-bottom: 60px;
+}
+
+.values-grid {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  flex-wrap: wrap;
+  margin-top: 30px;
+}
+
+.value-card {
+  background: var(--accent);
+  color: white;
+  padding: 30px 20px;
+  border-radius: 8px;
+  font-weight: bold;
+  min-width: 150px;
+  text-align: center;
+}
+
+/* Admin Team */
+.admin-team {
+  text-align: center;
+}
+
+.team-grid {
+  display: flex;
+  justify-content: center;
+  gap: 40px;
+  flex-wrap: wrap;
+  margin-top: 30px;
+}
+
+.team-card {
+  width: 220px;
+  text-align: center;
+}
+
+.team-card img {
+  width: 100%;
+  height: 220px;
+  object-fit: cover;
+  border-radius: 8px;
+}
+
+.team-card h3 {
+  margin-top: 15px;
+}
+
+.team-card p {
+  color: var(--subtext);
+}
+
+/* Admissions Page */
+.admissions-page {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 60px 20px;
+}
+
+.admissions-header {
+  text-align: center;
+  margin-bottom: 40px;
+}
+
+.admissions-header p {
+  color: var(--subtext);
+  line-height: 1.6;
+}
+
+.admissions-requirements {
+  margin-bottom: 40px;
+}
+
+.admissions-requirements ul {
+  list-style: disc;
+  padding-left: 20px;
+}
+
+.admissions-form form {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.admissions-form input {
+  padding: 12px 15px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  font-size: 1rem;
+}
+
+.admissions-form .cta-btn {
+  width: fit-content;
+  padding: 12px 25px;
+  border-radius: 6px;
+  background: var(--accent);
+  color: white;
+  font-weight: bold;
+  cursor: pointer;
+  border: none;
+}
+/* Gallery Page */
+.gallery-page {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 60px 20px;
+}
+
+.gallery-header {
+  text-align: center;
+  margin-bottom: 40px;
+}
+
+.gallery-header p {
+  color: var(--subtext);
+  line-height: 1.5;
+}
+
+/* Grid */
+.gallery-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 20px;
+}
+
+.gallery-card {
+  overflow: hidden;
+  border-radius: 8px;
+}
+
+.gallery-card img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+  transition: transform 0.3s ease;
+}
+
+.gallery-card img:hover {
+  transform: scale(1.05);
+}
+
+/* Contact Page */
+.contact-page {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 60px 20px;
+  text-align: center;
+}
+
+.contact-header p {
+  color: var(--subtext);
+  margin-bottom: 40px;
+}
+
+/* Contact Info */
+.contact-info {
+  display: flex;
+  justify-content: center;
+  gap: 40px;
+  flex-wrap: wrap;
+  margin-bottom: 50px;
+}
+
+.info-card {
+  width: 220px;
+  background: #f5f5f5;
+  padding: 20px;
+  border-radius: 8px;
+  font-weight: bold;
+}
+
+/* Contact Form */
+.contact-form form {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.contact-form input,
+.contact-form textarea {
+  padding: 12px 15px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  font-size: 1rem;
+}
+
+.contact-form .cta-btn {
+  width: fit-content;
+  padding: 12px 25px;
+  border-radius: 6px;
+  background: var(--accent);
+  color: white;
+  font-weight: bold;
+  cursor: pointer;
+  border: none;
+}
